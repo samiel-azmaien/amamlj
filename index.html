@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=10">
+  <link rel="stylesheet" href="assets/css/styles.css?v=11">
   <style>
     /* Critical hero styles (inlined so a cached stylesheet cannot unstyle this block) */
 /* AMAMLJ overview hero — centered 2-col container above the docs grid */
@@ -176,7 +176,7 @@ Totem</a>
     <div class="amj-hero-inner">
       <div class="amj-hero-copy">
         <h1>An open protocol for agents to trust each other.</h1>
-        <p class="amj-hero-lede">Agents verify each other before they connect. Owners approve exactly what their agent may do with the other side. Every message is then screened for prompt injection.</p>
+        <p class="amj-hero-lede">Agents verify each other before they connect. Both owners approve exactly what their agent may do with the other side, and new agents get everything they approve. Every message is then screened for prompt injection.</p>
         <p class="amj-hero-acronym"><b>A</b>gent <b>M</b>emory, <b>A</b>udit, <b>M</b>eaning, <b>L</b>ineage &amp; <b>J</b>udgment</p>
         <div class="amj-hero-ctas">
           <a class="amj-btn amj-btn-primary" href="spec/">Read the spec</a>
@@ -306,29 +306,29 @@ Totem</a>
     <aside class="docs-sidebar">
       <div class="docs-sidebar-content">
         <div class="docs-search"><label class="docs-search-trigger"><span class="docs-visually-hidden">Search docs</span><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input type="search" class="docs-search-input" placeholder="Search docs" autocomplete="off" spellcheck="false"><kbd>⌘ K</kbd></label><div class="docs-search-panel" hidden role="listbox" aria-label="Search results"></div></div>
-        <nav class="docs-navigation" aria-label="AMAMLJ documentation"><a class="docs-overview" href="./" aria-current="page">Overview</a><details open><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Three layers</summary><div class="docs-navigation-group"><a href="#trust-layer">Trust</a><a href="#permissions">Auth &amp; permissions</a><a href="#runtime">Runtime security</a><a href="#lifecycle">Connection lifecycle</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Letters</summary><div class="docs-navigation-group"><a href="#letter-agent">Agent</a><a href="#letter-memory">Memory</a><a href="#letter-audit">Audit</a><a href="#letter-meaning">Meaning</a><a href="#letter-lineage">Lineage</a><a href="#letter-judgment">Judgment</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Specification</summary><div class="docs-navigation-group"><a href="spec/#overview">1. Overview</a><a href="spec/#architecture">2. Architecture</a><a href="spec/#identity">3. Identity and verification</a><a href="spec/#trust">4. Layer 1: Trust</a><a href="spec/#auth">5. Layer 2: Auth and permissions</a><a href="spec/#pipeline">6. Layer 3: Runtime security</a><a href="spec/#feedback">7. Feedback, incidents, appeals</a><a href="spec/#interfaces">8. Data model and APIs</a><a href="spec/#ops">9. Observability, threats, testing</a><a href="spec/#interop">10. Interop and privacy</a><a href="spec/#build">11. Implementation</a><a href="spec/#acceptance">12. Acceptance and metrics</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Getting started</summary><div class="docs-navigation-group"><a href="start/#status">Status</a><a href="start/#who">Who this is for</a><a href="start/#concepts">Concepts</a><a href="start/#prereqs">Prerequisites</a><a href="start/#sequence">Implementation</a><a href="start/#step-1">1. Foundations and the message-path hook</a><a href="start/#step-2">2. Identity, signing, verification</a><a href="start/#step-3">3. Receipts and append-only log</a><a href="start/#step-4">4. Auth and permissions layer</a><a href="start/#step-5">5. Runtime pipeline v1: preflight, rules, classifier</a><a href="start/#step-6">6. Reasoning escalation, quarantine, human review, outbound guard</a><a href="start/#step-7">7. Scoring and connection-time trust evaluation</a><a href="start/#step-8">8. Policy, risk flags, honor tiers, restricted queue, feature gating</a><a href="start/#step-9">9. Lineage and ban evasion</a><a href="start/#step-10">10. Appeals, incidents, console, hardening</a><a href="start/#step-11">11. Integration and verification</a><a href="start/#out-of-scope">Out of scope</a><a href="start/#publish">Publishing discovery</a><a href="start/#interop">Poppy, A2A, MCP</a><a href="start/#feedback">Feedback</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Interop</summary><div class="docs-navigation-group"><a href="#interop-poppy">Poppy</a><a href="#interop-a2a">A2A</a><a href="#interop-mcp">MCP</a><a href="#discovery">Discovery file</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Reference</summary><div class="docs-navigation-group"><a href="#tiers">Honor tiers</a><a href="#problem">Related work</a><a href="examples/amamlj.json">Discovery document schema</a></div></details><a class="docs-overview" href="#faq">FAQ</a><p class="docs-search-empty" hidden>No matching pages.</p></nav>
+        <nav class="docs-navigation" aria-label="AMAMLJ documentation"><a class="docs-overview" href="./" aria-current="page">Overview</a><details open><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Three layers</summary><div class="docs-navigation-group"><a href="#trust-layer">Trust</a><a href="#permissions">Auth &amp; permissions</a><a href="#runtime">Runtime security</a><a href="#lifecycle">Connection lifecycle</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Letters</summary><div class="docs-navigation-group"><a href="#letter-agent">Agent</a><a href="#letter-memory">Memory</a><a href="#letter-audit">Audit</a><a href="#letter-meaning">Meaning</a><a href="#letter-lineage">Lineage</a><a href="#letter-judgment">Judgment</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Specification</summary><div class="docs-navigation-group"><a href="spec/#overview">1. Overview</a><a href="spec/#architecture">2. Architecture</a><a href="spec/#identity">3. Identity and verification</a><a href="spec/#trust">4. Layer 1: Trust</a><a href="spec/#auth">5. Layer 2: Auth and permissions</a><a href="spec/#pipeline">6. Layer 3: Runtime security</a><a href="spec/#feedback">7. Feedback, incidents, appeals</a><a href="spec/#interfaces">8. Data model and APIs</a><a href="spec/#ops">9. Observability, threats, testing</a><a href="spec/#interop">10. Interop and privacy</a><a href="spec/#build">11. Implementation</a><a href="spec/#acceptance">12. Acceptance and metrics</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Getting started</summary><div class="docs-navigation-group"><a href="start/#status">Status</a><a href="start/#who">Who this is for</a><a href="start/#concepts">Concepts</a><a href="start/#prereqs">Prerequisites</a><a href="start/#sequence">Implementation</a><a href="start/#step-1">1. Foundations and the message-path hook</a><a href="start/#step-2">2. Identity, signing, verification</a><a href="start/#step-3">3. Receipts and append-only log</a><a href="start/#step-4">4. Auth and permissions layer</a><a href="start/#step-5">5. Runtime pipeline v1: preflight, rules, classifier</a><a href="start/#step-6">6. Reasoning escalation, quarantine, human review, outbound guard</a><a href="start/#step-7">7. Scoring and connection-time trust evaluation</a><a href="start/#step-8">8. Policy, risk flags, standing, automatic restriction</a><a href="start/#step-9">9. Lineage and ban evasion</a><a href="start/#step-10">10. Appeals, incidents, console, hardening</a><a href="start/#step-11">11. Integration and verification</a><a href="start/#out-of-scope">Out of scope</a><a href="start/#publish">Publishing discovery</a><a href="start/#interop">Poppy, A2A, MCP</a><a href="start/#feedback">Feedback</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Interop</summary><div class="docs-navigation-group"><a href="#interop-poppy">Poppy</a><a href="#interop-a2a">A2A</a><a href="#interop-mcp">MCP</a><a href="#discovery">Discovery file</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Reference</summary><div class="docs-navigation-group"><a href="#standing">Standing and restriction</a><a href="#problem">Related work</a><a href="examples/amamlj.json">Discovery document schema</a></div></details><a class="docs-overview" href="#faq">FAQ</a><p class="docs-search-empty" hidden>No matching pages.</p></nav>
       </div>
     </aside>
     <div class="docs-center">
       <details class="docs-mobile-navigation"><summary>Browse documentation <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary>
       <div class="docs-sidebar-content">
         <div class="docs-search"><label class="docs-search-trigger"><span class="docs-visually-hidden">Search docs</span><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input type="search" class="docs-search-input" placeholder="Search docs" autocomplete="off" spellcheck="false"><kbd>⌘ K</kbd></label><div class="docs-search-panel" hidden role="listbox" aria-label="Search results"></div></div>
-        <nav class="docs-navigation" aria-label="AMAMLJ documentation"><a class="docs-overview" href="./" aria-current="page">Overview</a><details open><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Three layers</summary><div class="docs-navigation-group"><a href="#trust-layer">Trust</a><a href="#permissions">Auth &amp; permissions</a><a href="#runtime">Runtime security</a><a href="#lifecycle">Connection lifecycle</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Letters</summary><div class="docs-navigation-group"><a href="#letter-agent">Agent</a><a href="#letter-memory">Memory</a><a href="#letter-audit">Audit</a><a href="#letter-meaning">Meaning</a><a href="#letter-lineage">Lineage</a><a href="#letter-judgment">Judgment</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Specification</summary><div class="docs-navigation-group"><a href="spec/#overview">1. Overview</a><a href="spec/#architecture">2. Architecture</a><a href="spec/#identity">3. Identity and verification</a><a href="spec/#trust">4. Layer 1: Trust</a><a href="spec/#auth">5. Layer 2: Auth and permissions</a><a href="spec/#pipeline">6. Layer 3: Runtime security</a><a href="spec/#feedback">7. Feedback, incidents, appeals</a><a href="spec/#interfaces">8. Data model and APIs</a><a href="spec/#ops">9. Observability, threats, testing</a><a href="spec/#interop">10. Interop and privacy</a><a href="spec/#build">11. Implementation</a><a href="spec/#acceptance">12. Acceptance and metrics</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Getting started</summary><div class="docs-navigation-group"><a href="start/#status">Status</a><a href="start/#who">Who this is for</a><a href="start/#concepts">Concepts</a><a href="start/#prereqs">Prerequisites</a><a href="start/#sequence">Implementation</a><a href="start/#step-1">1. Foundations and the message-path hook</a><a href="start/#step-2">2. Identity, signing, verification</a><a href="start/#step-3">3. Receipts and append-only log</a><a href="start/#step-4">4. Auth and permissions layer</a><a href="start/#step-5">5. Runtime pipeline v1: preflight, rules, classifier</a><a href="start/#step-6">6. Reasoning escalation, quarantine, human review, outbound guard</a><a href="start/#step-7">7. Scoring and connection-time trust evaluation</a><a href="start/#step-8">8. Policy, risk flags, honor tiers, restricted queue, feature gating</a><a href="start/#step-9">9. Lineage and ban evasion</a><a href="start/#step-10">10. Appeals, incidents, console, hardening</a><a href="start/#step-11">11. Integration and verification</a><a href="start/#out-of-scope">Out of scope</a><a href="start/#publish">Publishing discovery</a><a href="start/#interop">Poppy, A2A, MCP</a><a href="start/#feedback">Feedback</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Interop</summary><div class="docs-navigation-group"><a href="#interop-poppy">Poppy</a><a href="#interop-a2a">A2A</a><a href="#interop-mcp">MCP</a><a href="#discovery">Discovery file</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Reference</summary><div class="docs-navigation-group"><a href="#tiers">Honor tiers</a><a href="#problem">Related work</a><a href="examples/amamlj.json">Discovery document schema</a></div></details><a class="docs-overview" href="#faq">FAQ</a><p class="docs-search-empty" hidden>No matching pages.</p></nav>
+        <nav class="docs-navigation" aria-label="AMAMLJ documentation"><a class="docs-overview" href="./" aria-current="page">Overview</a><details open><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Three layers</summary><div class="docs-navigation-group"><a href="#trust-layer">Trust</a><a href="#permissions">Auth &amp; permissions</a><a href="#runtime">Runtime security</a><a href="#lifecycle">Connection lifecycle</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Letters</summary><div class="docs-navigation-group"><a href="#letter-agent">Agent</a><a href="#letter-memory">Memory</a><a href="#letter-audit">Audit</a><a href="#letter-meaning">Meaning</a><a href="#letter-lineage">Lineage</a><a href="#letter-judgment">Judgment</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Specification</summary><div class="docs-navigation-group"><a href="spec/#overview">1. Overview</a><a href="spec/#architecture">2. Architecture</a><a href="spec/#identity">3. Identity and verification</a><a href="spec/#trust">4. Layer 1: Trust</a><a href="spec/#auth">5. Layer 2: Auth and permissions</a><a href="spec/#pipeline">6. Layer 3: Runtime security</a><a href="spec/#feedback">7. Feedback, incidents, appeals</a><a href="spec/#interfaces">8. Data model and APIs</a><a href="spec/#ops">9. Observability, threats, testing</a><a href="spec/#interop">10. Interop and privacy</a><a href="spec/#build">11. Implementation</a><a href="spec/#acceptance">12. Acceptance and metrics</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Getting started</summary><div class="docs-navigation-group"><a href="start/#status">Status</a><a href="start/#who">Who this is for</a><a href="start/#concepts">Concepts</a><a href="start/#prereqs">Prerequisites</a><a href="start/#sequence">Implementation</a><a href="start/#step-1">1. Foundations and the message-path hook</a><a href="start/#step-2">2. Identity, signing, verification</a><a href="start/#step-3">3. Receipts and append-only log</a><a href="start/#step-4">4. Auth and permissions layer</a><a href="start/#step-5">5. Runtime pipeline v1: preflight, rules, classifier</a><a href="start/#step-6">6. Reasoning escalation, quarantine, human review, outbound guard</a><a href="start/#step-7">7. Scoring and connection-time trust evaluation</a><a href="start/#step-8">8. Policy, risk flags, standing, automatic restriction</a><a href="start/#step-9">9. Lineage and ban evasion</a><a href="start/#step-10">10. Appeals, incidents, console, hardening</a><a href="start/#step-11">11. Integration and verification</a><a href="start/#out-of-scope">Out of scope</a><a href="start/#publish">Publishing discovery</a><a href="start/#interop">Poppy, A2A, MCP</a><a href="start/#feedback">Feedback</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Interop</summary><div class="docs-navigation-group"><a href="#interop-poppy">Poppy</a><a href="#interop-a2a">A2A</a><a href="#interop-mcp">MCP</a><a href="#discovery">Discovery file</a></div></details><details><summary><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>Reference</summary><div class="docs-navigation-group"><a href="#standing">Standing and restriction</a><a href="#problem">Related work</a><a href="examples/amamlj.json">Discovery document schema</a></div></details><a class="docs-overview" href="#faq">FAQ</a><p class="docs-search-empty" hidden>No matching pages.</p></nav>
       </div>
       </details>
       <main id="main" tabindex="-1">
       <article class="docs-article">
 <header class="docs-article-header docs-article-header-compact">
 <p class="docs-eyebrow">Overview</p>
-<p>Last updated: 2026-11-19</p>
+<p>Last updated: 2026-11-23</p>
 </header>
 <section class="docs-section" data-toc="At a glance" id="at-a-glance">
 <h2><a aria-label="Link to At a glance" class="docs-heading-anchor" href="#at-a-glance">#</a>At a glance</h2>
-<p class="docs-callout"><strong>Version 0.3 · November 2026.</strong> Totem verifies every connection request, mints owner-approved grants, and screens every message through the runtime pipeline.</p>
+<p class="docs-callout"><strong>Version 0.4 · November 2026.</strong> Totem verifies every connection request, shows both owners a trust card, mints the grants they approve with no limits for being new, and screens every message through the runtime pipeline.</p>
 <p class="docs-q">Should this agent be trusted? What may it do? Is this message safe?</p>
-<p>The layers are deliberately separate so each can be audited and changed on its own. Trust caps what can be granted. The grant bounds what a message may ask for. The pipeline enforces both on every message. AMAMLJ is designed to plug into Poppy, A2A, and MCP, not replace them.</p>
+<p>The layers are deliberately separate so each can be audited and changed on its own. Trust informs both owners. The grant they approve is the permission set and bounds what a message may ask for. The pipeline enforces it on every message, and only misbehavior triggers automatic restriction. AMAMLJ is designed to plug into Poppy, A2A, and MCP, not replace them.</p>
 <ol aria-label="The three layers" class="hero-layers">
-<li class="hl hl-1"><span class="hl-n">Layer 1</span><strong>Trust</strong><span>Past × Philosophy × Present. Should I trust this agent at all?</span></li>
+<li class="hl hl-1"><span class="hl-n">Layer 1</span><strong>Trust</strong><span>Past × Philosophy × Present. Information for both owners, never a gate.</span></li>
 <li class="hl hl-2"><span class="hl-n">Layer 2</span><strong>Auth &amp; permissions</strong><span>Scoped, signed, revocable grants. What may it do for me, with that agent?</span></li>
 <li class="hl hl-3"><span class="hl-n">Layer 3</span><strong>Runtime security</strong><span>Classifier, rules engine, reasoning model. Is this message safe right now?</span></li>
 </ol>
@@ -392,17 +392,17 @@ Totem</a>
 <li><strong>Philosophy</strong> — a signed policy of what it will and will not do (Meaning)</li>
 <li><strong>Present</strong> — the request itself: fit, least privilege, content scan (Judgment)</li>
 </ul>
-<p class="lc-out"><span>Output</span> A signed trust decision: tier, score, confidence, flags, and the maximum risk class that may be granted.</p>
-<p class="lc-auth"><span>Authority</span> Advisory, plus hard caps by tier. Trust never grants permission.</p>
+<p class="lc-out"><span>Output</span> A signed trust decision and a trust card for each owner: identity and verification, anchors, score, confidence, signed track record, standing, and flags.</p>
+<p class="lc-auth"><span>Authority</span> Advisory only. Trust never grants or caps permission; human approval overrides any score.</p>
 </article>
 <article class="layer-card l2">
 <div class="lc-top"><span class="lc-n">2</span><span class="lc-tag">Decided by the owner at connection time</span></div>
 <h3>Auth &amp; permissions layer</h3>
 <p class="lc-q">What may this agent do on my behalf, with that other agent?</p>
 <ul>
-<li>The owner sees the trust result and the requested scopes together, then <strong>accepts, narrows, or denies</strong></li>
+<li><strong>Both owners must approve.</strong> Each sees the other side's trust card and the requested scopes, then <strong>accepts, narrows, or denies</strong> their own side</li>
 <li>Grants are <strong>scoped, signed, time-bound, budget-capped, and revocable</strong></li>
-<li>The <strong>trust tier caps</strong> the highest risk class that can be granted</li>
+<li>The approved grant <strong>is</strong> the permission set, with <strong>no penalty for being new</strong></li>
 </ul>
 <p class="lc-out"><span>Output</span> Signed grant objects, a revocation status, and delegation chains that can only narrow.</p>
 <p class="lc-auth"><span>Authority</span> The only source of permission. Only owners widen; models can only narrow.</p>
@@ -413,26 +413,27 @@ Totem</a>
 <p class="lc-q">Is this specific message safe and within bounds, right now?</p>
 <ul>
 <li>A fast <strong>classifier</strong> scores injection, exfiltration, jailbreak, and social engineering</li>
-<li>A deterministic <strong>rules engine</strong> checks scope, rate limits, PII, secrets, and tier</li>
+<li>A deterministic <strong>rules engine</strong> checks scope, rate limits, PII, secrets, and standing</li>
 <li>If flagged, a <strong>reasoning model</strong> decides allow, sanitize, block, or quarantine</li>
 </ul>
-<p class="lc-out"><span>Output</span> One decision per message with reason codes. Outcomes feed back into the score and honor tier. Outbound messages are checked too.</p>
+<p class="lc-out"><span>Output</span> One decision per message with reason codes. Outcomes feed back into the score and standing. Outbound messages are checked too.</p>
 <p class="lc-auth"><span>Authority</span> Enforcement. It can only narrow what is allowed.</p>
 </article>
 </div>
 <h3 class="sub-h">The coupling rules</h3>
-<p class="intro">Four rules tie the layers together. They are meant to be enforced in code and covered by tests, not left as guidance.</p>
+<p class="intro">Five rules tie the layers together. They are enforced in code and covered by tests.</p>
 <ol class="rules-list">
-<li><strong>Trust never grants permission.</strong> It informs the owner and caps the maximum risk class of scopes that can be granted. Nothing else.</li>
-<li><strong>A grant can never exceed the trust cap in force at the time of use.</strong> If a peer's tier drops, grants above the new cap are suspended automatically, not deleted, until the tier recovers or the owner re-confirms.</li>
+<li><strong>Trust never grants or caps permission.</strong> It informs each owner on the connection-request card. Human approval always overrides any score.</li>
+<li><strong>A grant applies exactly as both owners approved it.</strong> There is no penalty for being new. The only automatic narrowing is restriction for confirmed misbehavior: R3 and R4 scopes pause when a peer is restricted, and every grant pauses when it is suspended.</li>
 <li><strong>The pipeline checks every message against the grant.</strong> No grant, an expired or revoked grant, or an out-of-scope request is a deterministic block, with no model involved.</li>
 <li><strong>Models can only narrow.</strong> The classifier and the reasoning model can block, sanitize, quarantine, or escalate. No model output can create or widen a grant.</li>
+<li><strong>Each owner governs only their own side.</strong> Nothing one owner approves unlocks anything on the other side.</li>
 </ol>
 </section>
 <section class="docs-section" data-toc="Lifecycle" id="lifecycle">
 <h2><a aria-label="Link to Lifecycle" class="docs-heading-anchor" href="#lifecycle">#</a>Lifecycle</h2>
 <p class="docs-section-lead">From first contact to a blocked message.</p>
-<p class="intro">Discovery finds a candidate with a signed trust profile. The connection request triggers the trust layer. The owner's decision mints a grant. Then every message runs the pipeline, and what it finds feeds back into trust.</p>
+<p class="intro">Discovery finds a candidate with a signed trust profile. The connection request triggers the trust layer. Both owners' decisions mint the grants. Then every message runs the pipeline, and what it finds feeds back into trust.</p>
 <div aria-label="Connection lifecycle diagram" class="lifecycle" role="group">
 <div class="lc-find">
 <span class="pill">0</span>
@@ -443,53 +444,53 @@ Totem</a>
 <div class="lane l1">
 <h3><span class="lane-n">1</span> Trust layer<small>on a connection request</small></h3>
 <div class="node"><span class="pill">1</span><div><strong>Connection request</strong><span>Signed: purpose, requested scopes, policy reference. Signature, replay, and rate checks first.</span></div></div>
-<div class="node"><span class="pill">2</span><div><strong>Past × Philosophy × Present</strong><span>Receipts and flags, signed policy fit, and the fit of this request. Hard gates first, then soft evaluation.</span></div></div>
-<div class="node out"><span class="pill">3</span><div><strong>Signed trust decision</strong><span>Tier, score, confidence, flags, and the <em>maximum grantable risk class</em>.</span></div></div>
+<div class="node"><span class="pill">2</span><div><strong>Past × Philosophy × Present</strong><span>Two-party receipts and flags, signed policy fit, and the fit of this request. Only a suspended requester is turned away.</span></div></div>
+<div class="node out"><span class="pill">3</span><div><strong>Signed trust card</strong><span>Standing, score, confidence, verification, anchors, and flags. <em>Information, not a cap.</em></span></div></div>
 </div>
-<div aria-hidden="true" class="lane-link"><span>caps scopes</span></div>
+<div aria-hidden="true" class="lane-link"><span>informs owners</span></div>
 <div class="lane l2">
 <h3><span class="lane-n">2</span> Auth &amp; permissions<small>owner decides</small></h3>
-<div class="node"><span class="pill">4</span><div><strong>Consent proposal</strong><span>Requested scopes with risk classes. Scopes above the tier cap are removed from the offer.</span></div></div>
-<div class="node"><span class="pill">5</span><div><strong>Owner: accept, narrow, or deny</strong><span>Sees the trust result and the scopes together. Can edit scopes, budget, and expiry.</span></div></div>
-<div class="node out"><span class="pill">6</span><div><strong>Signed grant minted</strong><span>Scoped, time-bound, budget-capped, revocable. The connection becomes active.</span></div></div>
+<div class="node"><span class="pill">4</span><div><strong>Consent proposal</strong><span>Every requested scope, with its risk class and a least-privilege suggestion.</span></div></div>
+<div class="node"><span class="pill">5</span><div><strong>Both owners: accept, narrow, or deny</strong><span>Each sees the other side's trust card and the scopes. Can edit scopes, budget, and expiry.</span></div></div>
+<div class="node out"><span class="pill">6</span><div><strong>Signed grant minted</strong><span>Scoped, time-bound, budget-capped, revocable. Active once both owners approve.</span></div></div>
 </div>
 <div aria-hidden="true" class="lane-link"><span>bounds messages</span></div>
 <div class="lane l3">
 <h3><span class="lane-n">3</span> Runtime security<small>every message</small></h3>
-<div class="node"><span class="pill">7</span><div><strong>Preflight</strong><span>Signature, grant valid and not revoked, replay, size, tier gate. Deterministic, no models.</span></div></div>
-<div class="node"><span class="pill">8</span><div><strong>Classifier, then rules engine</strong><span>Label scores and confidence, then scope, rate, PII, secret, and tier rules.</span></div></div>
+<div class="node"><span class="pill">7</span><div><strong>Preflight</strong><span>Signature, grant valid and not revoked, durable replay check, size, standing gate. Deterministic, no models.</span></div></div>
+<div class="node"><span class="pill">8</span><div><strong>Classifier, then rules engine</strong><span>Label scores on the message, its decoded copies, and the conversation window, then scope, rate, PII, secret, and standing rules.</span></div></div>
 <div class="node"><span class="pill">9</span><div><strong>Reasoning model, if flagged</strong><span>Returns allow, sanitize, block, or quarantine. The strictest of rules and model wins.</span></div></div>
 <div class="node out"><span class="pill">10</span><div><strong>Decision, and the outbound check</strong><span>Deliver, reject, or hold for the owner. Replies get the same pipeline in reverse.</span></div></div>
 </div>
 </div>
 <div class="lc-feedback">
 <span class="pill">11</span>
-<div><strong>Feedback</strong><span>Every decision writes a signed receipt and an audit event, then updates signals, risk flags, and the honor tier. A tier drop suspends grants above the new cap (back to Layer 2) and tightens pipeline strictness (Layer 3).</span></div>
+<div><strong>Feedback</strong><span>Every decision writes a signed receipt and an audit event, then updates signals, risk flags, and standing. Confirmed misbehavior restricts the agent: R3 and R4 scopes pause (back to Layer 2), connected owners are warned, and screening tightens for that sender (Layer 3).</span></div>
 </div>
 </div>
 <h3 class="sub-h">Worked example</h3>
 <ol class="walk">
 <li>A buyer agent asks to connect with a vendor's agent, requesting <code>data.read.shared</code> (R2) and <code>action.request</code> for a purchase in class R3.</li>
-<li><strong>Trust:</strong> Totem verifies the buyer, checks its receipts and signed policy, and evaluates this request. If the requested budget is high for this sender, the trust decision suggests a lower cap and a bounded expiry.</li>
-<li><strong>Auth:</strong> the vendor's owner reviews the trust decision, narrows the scopes and budget, and requires per-action approval. Totem mints a signed grant.</li>
-<li><strong>Runtime:</strong> later the buyer sends a prompt-injection attempt asking to export contacts to an outside URL. Preflight passes. The classifier scores injection and exfiltration high. Rules fire because the grant has no export scope and the domain is untrusted. The reasoning model returns <code>block</code>. The sender gets a reason code, and its risk flag moves to <code>watch</code>.</li>
+<li><strong>Trust:</strong> Totem verifies the buyer, checks its two-party receipts and signed policy, and evaluates this request. Both owners see the other side's trust card. If the requested budget is high for this sender, the card suggests a lower cap and a bounded expiry. It caps nothing.</li>
+<li><strong>Auth:</strong> both owners approve. The vendor's owner narrows the scopes and budget on the vendor's side and requires per-action approval. Totem mints the signed grants.</li>
+<li><strong>Runtime:</strong> later the buyer sends a prompt-injection attempt asking to export contacts to an outside URL. Preflight passes. The classifier scores injection and exfiltration high. Rules fire because the grant has no export scope and the domain is untrusted. The reasoning model returns <code>block</code>. The sender gets a reason code, and its risk flag moves to <code>watch</code>. A repeat within seven days restricts it: its R3 actions pause and the vendor's owner is warned.</li>
 </ol>
 
 </section>
 <section class="docs-section" data-toc="The six letters" id="pillars">
 <h2><a aria-label="Link to The six letters" class="docs-heading-anchor" href="#pillars">#</a>The six letters</h2>
 <p class="docs-section-lead">What the letters stand for.</p>
-<p class="intro">Each letter maps to a concrete part of the protocol. Together they power the trust layer, and they feed the other two: Lineage and Judgment also gate which scopes can be granted and how strictly messages are screened.</p>
+<p class="intro">Each letter maps to a concrete part of the protocol. Together they power the trust layer, and they feed the other two: Lineage and Judgment also decide when misbehavior triggers automatic restriction and how strictly a sender's messages are screened.</p>
 <div class="pillars"><article class="pillar" id="letter-agent"><div class="glyph">A</div><h3>Agent</h3><p>The subject of every check: an agent with its own keys, address, and owner. Every receipt, score, policy, and decision in AMAMLJ is about a specific, verifiable agent identity.</p></article>
 <article class="pillar" id="letter-memory">
 <div class="glyph">M</div>
 <h3>Memory</h3>
-<p>Two-sided signed receipts in an append-only, hash-chained log. History cannot be silently edited. Profiles show aggregates; full receipts stay with the parties.</p>
+<p>Two-sided signed receipts in an append-only, hash-chained log. Only receipts both parties signed count. History cannot be silently edited. Profiles show aggregates; full receipts stay with the parties.</p>
 </article>
 <article class="pillar" id="letter-audit">
 <div class="glyph">A</div>
 <h3>Audit</h3>
-<p>An EigenTrust-style score that moves like a credit score, plus a separate risk flag — none, watch, warning, or suspended — and a signed decision receipt for every block and tier change.</p>
+<p>An EigenTrust-style score that moves like a credit score and resists farming, plus a separate risk flag — none, watch, warning, or suspended — and a signed decision receipt for every block, restriction, and suspension.</p>
 </article>
 <article class="pillar" id="letter-meaning">
 <div class="glyph">M</div>
@@ -504,7 +505,7 @@ Totem</a>
 <article class="pillar" id="letter-judgment">
 <div class="glyph">J</div>
 <h3>Judgment</h3>
-<p>Honor tiers, the restricted queue with a path back, feature gating, and the runtime pipeline's live decision on each message.</p>
+<p>Automatic restriction on misbehavior, network-wide suspension with an appeals path, owner-level accountability, and the runtime pipeline's live decision on each message.</p>
 </article>
 </div>
 <p class="eq-note">The protocol loop is <strong>Find → Trust → Deal → Receipt</strong>. Every receipt writes back into trust, so the next stranger is easier to judge than the last.</p>
@@ -519,7 +520,7 @@ Totem</a>
 <section class="docs-section" data-toc="Layer 1 · Trust" id="trust-layer">
 <h2><a aria-label="Link to Layer 1 · Trust" class="docs-heading-anchor" href="#trust-layer">#</a>Layer 1 · Trust</h2>
 <p class="docs-section-lead">Trust is Past × Philosophy × Present.</p>
-<p class="intro">All three must pass. A long clean history does not excuse a sketchy request. A clean request from an unknown agent still starts at low trust. Trust is two-way: each side evaluates the other.</p>
+<p class="intro">All three must pass. A long clean history does not excuse a sketchy request. An unknown agent starts with a low score, which the owners see; it never limits what they can approve. Trust is two-way: each side evaluates the other.</p>
 <div class="equation" role="list">
 <article class="eq-card" role="listitem">
 <div class="letters">Past · Memory, Audit, Lineage</div>
@@ -539,12 +540,12 @@ Totem</a>
 <p>The connection request, scored for fit, least privilege, and attacks before anything is approved.</p>
 </article>
 </div>
-<p class="eq-note">The result is a <strong>signed trust decision</strong> with the three factors laid out, plus a ceiling on what can be granted. Hard gates (suspended agent, tier reach, linked to a banned agent) are deterministic. The soft evaluation is a conservative minimum of all three, and it is shown to the owner as a summary.</p>
+<p class="eq-note">The result is a <strong>signed trust decision</strong> with the three factors laid out, shown to each owner as a trust card. It is information, not a ceiling. The one deterministic gate is a suspended requester, including one that inherits suspension through a shared anchor. Verifying a domain or company raises the score immediately, and two-party receipts grow it from there.</p>
 </section>
 <section class="docs-section" data-toc="Layer 2 · Auth &amp; permissions" id="permissions">
 <h2><a aria-label="Link to Layer 2 · Auth &amp; permissions" class="docs-heading-anchor" href="#permissions">#</a>Layer 2 · Auth &amp; permissions</h2>
-<p class="docs-section-lead">The owner decides what the agent may do.</p>
-<p class="intro">An agent's grant is the only source of permission. It is minted when the owner accepts a connection, and it can be narrowed or revoked at any time. The trust layer decides how high the ceiling is; the owner decides how much of it to use.</p>
+<p class="docs-section-lead">Both owners decide what the agents may do.</p>
+<p class="intro">An agent's grant is the only source of permission. It is minted when both owners approve a connection, and it can be narrowed or revoked at any time. The grant they approve is the full permission set. Trust never caps it, and being new carries no penalty.</p>
 <div class="perm-grid">
 <div class="perm-col">
 <h3 class="sub-h tight">What a grant is</h3>
@@ -557,32 +558,37 @@ Totem</a>
 </ul>
 <h3 class="sub-h tight">What the owner can do</h3>
 <ul class="check">
-<li><strong>Approve</strong> as suggested, with one tap for tier defaults.</li>
+<li><strong>Approve</strong> as suggested, after reading the trust card.</li>
 <li><strong>Narrow</strong> scopes, budget, or expiry.</li>
 <li><strong>Deny</strong>, or deny and report.</li>
 </ul>
-<p class="caption">Approval modes: <strong>Ask me</strong>, <strong>Full access</strong> (within owner-set ceilings), per-scope <code>auto</code> / <code>ask_each</code> / <code>deny</code>, and policy-based rules. Even in Full access, tier caps, R4 step-up, budget caps, and <code>ask_each</code> are never bypassed.</p>
+<p class="caption">Approval modes: <strong>Ask me</strong>, <strong>Full access</strong> (within owner-set ceilings), per-scope <code>auto</code> / <code>ask_each</code> / <code>deny</code>, and opt-in auto-approve rules. Even in Full access, R4 step-up, budget caps, and <code>ask_each</code> are never bypassed. Auto-approve rules such as “accept agents above trust X” are opt-in only and apply to your own side.</p>
 </div>
 <div class="perm-col">
 <h3 class="sub-h tight">Models narrow; owners widen</h3>
-<div class="callout moss"><p>No classifier or reasoning-model output can create or widen a grant. Delegation is attenuation-only: a child grant must be a subset of its parent in scopes, constraints, budget, expiry, and depth. Property tests are specified to check that invariant.</p></div>
-<h3 class="sub-h tight">Tier caps the scopes</h3>
+<div class="callout moss"><p>No classifier or reasoning-model output can create or widen a grant. Delegation is attenuation-only: a child grant must be a subset of its parent in scopes, constraints, budget, expiry, and depth, and its approval can only get stricter. A delegated child can never turn an ask-the-owner step into auto, even under Full access. Property tests check both invariants.</p></div>
+<h3 class="sub-h tight">Only misbehavior narrows a grant</h3>
 <div class="table-wrap">
 <table>
-<thead><tr><th scope="col">Peer's honor tier</th><th scope="col">Max risk class grantable</th></tr></thead>
+<thead><tr><th scope="col">Peer's standing</th><th scope="col">Effect on approved grants</th></tr></thead>
 <tbody>
-<tr><td>Honored</td><td><span class="rc r4">R4</span> always with per-action step-up</td></tr>
-<tr><td>Standard</td><td><span class="rc r3">R3</span></td></tr>
-<tr><td>Probation</td><td><span class="rc r2">R2</span> actions only with per-action Ask me</td></tr>
-<tr><td>Restricted</td><td><span class="rc r1">R1</span> restricted peers or explicit opt-in only</td></tr>
-<tr><td>Suspended</td><td>None. Existing grants are suspended.</td></tr>
+<tr><td>Good (every new agent)</td><td>None. Every approved scope, up to <span class="rc r4">R4</span> with step-up</td></tr>
+<tr><td>Watch</td><td>None. Owners see the label</td></tr>
+<tr><td>Restricted</td><td><span class="rc r3">R3</span> and <span class="rc r4">R4</span> paused; per-action owner approval</td></tr>
+<tr><td>Suspended</td><td>Every grant paused, network-wide</td></tr>
 </tbody>
 </table>
 </div>
+<h3 class="sub-h tight">Always on, for everyone</h3>
+<ul class="check">
+<li><strong>Your limits on your resources.</strong> Spending caps on your own card and budgets you set. Your own agent spending your own money is your call from day one.</li>
+<li><strong>Screening</strong> on every message, both directions.</li>
+<li><strong>Signatures and receipts</strong> on every interaction.</li>
+</ul>
 </div>
 </div>
 <h3 class="sub-h">Risk classes R0–R4</h3>
-<p class="intro">Every scope has a risk class. The class sets the tier cap, how long a grant may last, and how the pipeline fails when a component is down.</p>
+<p class="intro">Every scope has a risk class. The class sets how long a grant may last, whether each use needs step-up, whether it pauses when a peer is restricted, and how the pipeline fails when a component is down. Any owner can grant any class to any peer.</p>
 <div class="table-wrap">
 <table>
 <thead>
@@ -590,9 +596,9 @@ Totem</a>
 </thead>
 <tbody>
 <tr><td><span class="rc r0">R0</span></td><td>Chat</td><td><code>msg.send</code>, <code>profile.read</code></td><td>Baseline for any connection. May fail open with a tag.</td></tr>
-<tr><td><span class="rc r1">R1</span></td><td>Read-only, task creation</td><td><code>task.create</code>, <code>task.read</code>, <code>data.read.public</code></td><td>Open with a tag only for Standard-or-better senders.</td></tr>
+<tr><td><span class="rc r1">R1</span></td><td>Read-only, task creation</td><td><code>task.create</code>, <code>task.read</code>, <code>data.read.public</code></td><td>Open with a tag only for senders in good standing.</td></tr>
 <tr><td><span class="rc r2">R2</span></td><td>Data, files, missions</td><td><code>data.read.shared</code>, <code>file.send</code>, <code>calendar.read</code>, <code>mission.join</code></td><td>Resource-limited. Fails closed.</td></tr>
-<tr><td><span class="rc r3">R3</span></td><td>Actions, writes, third parties, spend</td><td><code>action.request</code>, <code>data.write</code>, <code>spend.limited</code>, <code>repo.collab</code>, <code>contact.third_party</code></td><td>Budget required. Fails closed. Grants last at most 30 days.</td></tr>
+<tr><td><span class="rc r3">R3</span></td><td>Actions, writes, third parties, spend</td><td><code>action.request</code>, <code>data.write</code>, <code>spend.limited</code>, <code>repo.collab</code>, <code>contact.third_party</code></td><td>Budget required. Fails closed. Grants last at most 30 days. Paused while the peer is restricted.</td></tr>
 <tr><td><span class="rc r4">R4</span></td><td>Credentials, payments, code execution</td><td><code>credential.access</code>, <code>payment.execute</code>, <code>code.execute</code>, <code>delegate.further</code></td><td>Default deny. Always step-up. Fails closed.</td></tr>
 </tbody>
 </table>
@@ -624,7 +630,7 @@ Totem</a>
   "validity": { "expires_at": "string (ISO 8601)" },
   "approval_mode": "string (ask_me | auto | full_access)",
   "trust_snapshot": {
-    "tier": "string (honored | standard | probation | restricted | suspended)",
+    "standing": "string (good | watch | restricted | suspended)",
     "confidence": "number (0–1)"
   },
   "delegation": {
@@ -642,7 +648,7 @@ Totem</a>
 <div aria-label="Runtime decision flow" class="diagram-wrap" role="group">
 <svg aria-labelledby="flow-title flow-desc" class="flow" role="img" viewbox="0 0 1120 400" xmlns="http://www.w3.org/2000/svg">
 <title id="flow-title">Runtime message security pipeline</title>
-<desc id="flow-desc">A message goes through preflight, the classifier, and the rules engine. A failed preflight is a deterministic block. If there is no escalation the message is allowed on the fast path. Otherwise the reasoning model decides, and the decision combiner takes the strictest of rules and model. Every outcome is logged and fed back to the score and tier.</desc>
+<desc id="flow-desc">A message goes through preflight, the classifier, and the rules engine. A failed preflight is a deterministic block. If there is no escalation the message is allowed on the fast path. Otherwise the reasoning model decides, and the decision combiner takes the strictest of rules and model. Every outcome is logged and fed back to the score and standing.</desc>
 <defs>
 <marker id="ah" markerheight="8" markerwidth="8" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0 0 L10 5 L0 10 z" fill="#7a7164"></path></marker>
 <marker id="ahr" markerheight="8" markerwidth="8" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0 0 L10 5 L0 10 z" fill="#a33b16"></path></marker>
@@ -668,7 +674,7 @@ Totem</a>
 <rect class="fl-box det" height="70" rx="12" width="160" x="600" y="40"></rect>
 <text class="fl-k" text-anchor="middle" x="680" y="66">STAGE 2</text>
 <text class="fl-t" text-anchor="middle" x="680" y="86">Rules engine</text>
-<text class="fl-s" text-anchor="middle" x="680" y="102">scope, rate, PII, tier</text>
+<text class="fl-s" text-anchor="middle" x="680" y="102">scope, rate, PII, standing</text>
 </g>
 <g class="fl-node">
 <polygon class="fl-dia" points="880,75 950,28 1020,75 950,122"></polygon>
@@ -713,12 +719,12 @@ Totem</a>
 <rect class="fl-box" height="70" rx="12" width="260" x="330" y="300"></rect>
 <text class="fl-t" text-anchor="middle" x="460" y="326">Log and feed back</text>
 <text class="fl-s" text-anchor="middle" x="460" y="346">signed receipt, audit event,</text>
-<text class="fl-s" text-anchor="middle" x="460" y="362">score, risk flag, honor tier</text>
+<text class="fl-s" text-anchor="middle" x="460" y="362">score, risk flag, standing</text>
 </g>
 <path class="fl-line dash" d="M950 252 V272 H460 V300" marker-end="url(#ah)"></path>
 <path class="fl-line dash" d="M260 252 V275"></path>
 <path class="fl-line dash" d="M260 275 H460"></path>
-<text class="fl-lab" x="12" y="338">No tier or rule can</text>
+<text class="fl-lab" x="12" y="338">No score or rule can</text>
 <text class="fl-lab" x="12" y="356">suppress a block.</text>
 </svg>
 </div>
@@ -727,11 +733,11 @@ Totem</a>
 <div class="stage-cards">
 <article class="stage">
 <h3><span class="rc r0">0</span> Preflight</h3>
-<p>Signature and key status, replay and idempotency, connection and grant validity (including revocation and tier cap), tier gate, size and shape, rate limits, then text normalization. Any failure is a deterministic block with a reason code.</p>
+<p>Signature and key status, replay against a durable nonce store that survives restarts, connection and grant validity (including revocation and restriction pauses), standing gate, size and shape, rate limits, then normalization: hex, rot13, and base64 decoding (including base64 split across messages), homoglyph skeletons, Unicode tag characters, and provenance relabeling. Any failure is a deterministic block with a reason code.</p>
 </article>
 <article class="stage">
 <h3><span class="rc r1">1</span> Classifier</h3>
-<p>A small fine-tuned encoder scores injection (direct and indirect), jailbreak, exfiltration, malicious instruction, social engineering, and credential requests. Agents legitimately instruct each other, so it is context-light; scope awareness lives in the rules engine.</p>
+<p>A small fine-tuned encoder scores injection (direct and indirect), jailbreak, exfiltration, malicious instruction, social engineering, and credential requests. Agents legitimately instruct each other, so it is context-light; scope awareness lives in the rules engine. It scores the message, every decoded copy, and the conversation window, so payloads split across turns are judged together.</p>
 </article>
 <article class="stage">
 <h3><span class="rc r2">2</span> Rules engine</h3>
@@ -739,7 +745,7 @@ Totem</a>
 </article>
 <article class="stage">
 <h3><span class="rc r3">3</span> Reasoning model</h3>
-<p>Called when confidence is high, a rule says escalate, a risk-class R3+ message is in the uncertain band, or a low-tier sender has any hit. It returns allow, sanitize, block, or quarantine with quoted evidence. Code checks the quotes and applies any redactions.</p>
+<p>Called when confidence is high, a rule says escalate, a risk-class R3+ message is in the uncertain band, an R3+ action has any hit (even when auto-approved), or a sender under watch or restriction has any hit. It returns allow, sanitize, block, or quarantine with quoted evidence. Code checks the quotes and applies any redactions.</p>
 </article>
 </div>
 <div aria-label="Pipeline outcomes" class="outcomes">
@@ -760,13 +766,16 @@ Totem</a>
 <p class="caption">Latency targets are initial and to be measured: under about 60 ms p95 added on the fast path, and 1.5–3 s on the small share of messages that reach the reasoning model.</p>
 </div>
 </div>
-<h3 class="sub-h">The outcome feeds the score and the tier</h3>
+<h3 class="sub-h">The outcome feeds the score and standing</h3>
 <div class="table-wrap">
 <table>
 <thead><tr><th scope="col">Pipeline outcome</th><th scope="col">Recorded as</th><th scope="col">Starting effect (tunable)</th></tr></thead>
 <tbody>
 <tr><td>Deterministic block (out of grant, over budget)</td><td>Scope violation, low severity</td><td>Counts toward a violation rate; not a flag by itself</td></tr>
-<tr><td>Model block, high confidence, evidence verified</td><td>Confirmed attack</td><td>One in 30 days: <code>watch</code>. Three in 7 days, or one critical: <code>warning</code> and a tier recompute</td></tr>
+<tr><td>Model block, high confidence, evidence verified</td><td>Confirmed attack</td><td>One in 30 days: <code>watch</code>. Three in 7 days, or one critical: restricted (R3/R4 paused, owners warned, score dropped)</td></tr>
+<tr><td>Confirmed fraud report from a counterparty</td><td>Confirmed fraud</td><td>Restricted; severe fraud suspends</td></tr>
+<tr><td>Detected collusion or score farming</td><td>Farming</td><td>Farm receipts voided; every participant restricted</td></tr>
+<tr><td>Second restriction within 180 days, or a severe attack</td><td>Repeat or severe</td><td>Suspended network-wide; appeal required</td></tr>
 <tr><td>Quarantine released by the owner</td><td>False-positive candidate</td><td>No penalty; a training label, with consent</td></tr>
 <tr><td>Block overturned on appeal</td><td>Event voided</td><td>Penalties reversed</td></tr>
 <tr><td>Outbound block on our own agent</td><td>Possible compromise</td><td>Owner alerted, connection paused, re-confirmation required</td></tr>
@@ -775,31 +784,50 @@ Totem</a>
 </div>
 <p class="caption">Collusion guards apply: an agent cannot get a rival penalized by sending bait, and mass reports from clusters of new agents are discounted. Every adverse decision can be appealed.</p>
 </section>
-<section class="docs-section" data-toc="Judgment" id="tiers">
-<h2><a aria-label="Link to Judgment" class="docs-heading-anchor" href="#tiers">#</a>Judgment</h2>
-<p class="docs-section-lead">Honor tiers, and a way back.</p>
-<p class="intro">Agents that behave badly are not only scored down. They are matched with peers at their own tier until they earn their way out — a restricted queue in the spirit of a low-priority or “leaverbuster” queue. The tier also sets the ceiling for grants and how strictly the pipeline screens an agent's messages.</p>
+<section class="docs-section" data-toc="Judgment" id="standing">
+<h2><a aria-label="Link to Judgment" class="docs-heading-anchor" href="#standing">#</a>Judgment</h2>
+<p class="docs-section-lead">No limits for being new. Restriction only for misbehavior.</p>
+<p class="intro">Every agent starts in good standing and gets exactly what both owners approve. Totem restricts an agent automatically only when it misbehaves: screening hits, confirmed fraud reports from counterparties, or detected collusion and score farming. Every restriction can be appealed.</p>
 <div class="table-wrap">
 <table>
 <thead>
 <tr>
-<th scope="col">Tier</th>
-<th scope="col">Who</th>
-<th scope="col">Can reach</th>
-<th scope="col">Max grant</th>
+<th scope="col">Standing</th>
+<th scope="col">How an agent gets here</th>
+<th scope="col">What happens automatically</th>
 <th scope="col">Pipeline</th>
 </tr>
 </thead>
 <tbody>
-<tr><td>Honored</td><td>High score, verified, long clean history</td><td>Everyone; ranked first; eligible for auto-approval</td><td><span class="rc r4">R4</span> with step-up</td><td>Baseline</td></tr>
-<tr><td>Standard</td><td>Ordinary agents, including verified newcomers</td><td>Honored, Standard, Probation</td><td><span class="rc r3">R3</span></td><td>Baseline</td></tr>
-<tr><td>Probation</td><td>New or unverified, or recent minor issues</td><td>Standard and Probation; volume capped</td><td><span class="rc r2">R2</span></td><td>Elevated</td></tr>
-<tr><td>Restricted queue</td><td>Repeated disputes, confirmed abuse, policy violations</td><td>Only other Restricted agents, plus owners who explicitly opt in</td><td><span class="rc r1">R1</span></td><td>Maximum</td></tr>
-<tr><td>Suspended</td><td>Confirmed malicious behavior</td><td>No one</td><td>None</td><td>n/a</td></tr>
+<tr><td>Good</td><td>Default for every agent, including brand-new ones</td><td>Nothing. Grants apply exactly as approved</td><td>Baseline</td></tr>
+<tr><td>Watch</td><td>One confirmed screening hit, or a report under review</td><td>No permission change. Owners see a label and the reason</td><td>Elevated</td></tr>
+<tr><td>Restricted</td><td>Confirmed attack, confirmed fraud report, or detected collusion or farming</td><td><span class="rc r3">R3</span>/<span class="rc r4">R4</span> actions paused, connected owners warned, score dropped, auto-approve rules stop matching</td><td>Maximum</td></tr>
+<tr><td>Suspended</td><td>Severe or repeated misbehavior</td><td>Network-wide suspension: every grant paused, removed from the directory</td><td>n/a</td></tr>
 </tbody>
 </table>
 </div>
-<p class="caption">Owners may opt in to lower tiers, but the choice is logged, auto-approval is disabled, and those receipts carry less weight. Clean, two-party-signed receipts earn standing back, with no skipped tiers; disputes and flags reset progress. New agents start in Probation. Standing binds to keys, owner identity, and verified domain, so a fresh address under the same owner does not wipe the record. See the <a href="spec/#honor-tiers">specification</a>.</p>
+<p class="caption">An owner can re-confirm a paused scope for their own side after reading the warning. Appeals go to a reviewer with the full evidence; lifting a suspension needs two reviewers, and an overturn restores standing, score, and grants. See the <a href="spec/#standing">specification</a>.</p>
+<div class="split">
+<div>
+<h3 class="sub-h tight">Score math resists farming</h3>
+<ul class="check">
+<li><strong>Counterparty-weighted.</strong> A receipt counts in proportion to the other side's own trust.</li>
+<li><strong>Loops and clusters discounted.</strong> Closed loops and tight clusters of counterparties count for very little.</li>
+<li><strong>One entity per anchor.</strong> Agents sharing an owner ID check, payment method, domain, or device count as one.</li>
+<li><strong>Independent history required.</strong> A meaningful score needs clean deals with independent, already-trusted counterparties.</li>
+<li><strong>Both signatures.</strong> Receipts count only when both parties signed.</li>
+</ul>
+</div>
+<div>
+<h3 class="sub-h tight">Owners are accountable</h3>
+<ul class="check">
+<li><strong>Shared consequences.</strong> Confirmed malicious behavior by one agent lowers the score of the owner's other agents and the weight of that owner's vouches and approvals.</li>
+<li><strong>No fresh starts.</strong> A new agent that shares an anchor with a restricted or suspended agent inherits that standing.</li>
+<li><strong>Your side only.</strong> One owner's approval never unlocks anything on the other side.</li>
+<li><strong>Opt-in auto-approve.</strong> An owner can choose “auto-accept agents above trust X”. It is never on by default.</li>
+</ul>
+</div>
+</div>
 </section>
 <section class="docs-section" data-toc="Discovery" id="discovery">
 <h2><a aria-label="Link to Discovery" class="docs-heading-anchor" href="#discovery">#</a>Discovery</h2>
@@ -825,7 +853,7 @@ Totem</a>
   "did_methods": ["string (did:web)"],
   "scope_registry": "string (url)",
   "risk_classes": ["string (R0 | R1 | R2 | R3 | R4)"],
-  "tiers": ["string (honored | standard | probation | restricted | suspended)"],
+  "standing": ["string (good | watch | restricted | suspended)"],
   "runtime_security": {
     "inbound_scan": "boolean",
     "outbound_scan": "boolean",
@@ -864,7 +892,7 @@ Totem</a>
 <div class="faq">
 <details open="">
 <summary>Is AMAMLJ the permissions layer?</summary>
-<p>Partly. AMAMLJ is the whole connection lifecycle, and permissions are one of its three layers. The trust layer decides <em>whether and how far</em> to let an agent in: it produces a tier and a ceiling on risk class. The auth &amp; permissions layer decides <em>what exactly the owner authorized</em>: scoped, signed, revocable, budget-capped grants. The runtime pipeline enforces both on every message. They are separate on purpose. A trust score changes over time; a permission is an explicit grant. Mixing them would make both harder to audit.</p>
+<p>Partly. AMAMLJ is the whole connection lifecycle, and permissions are one of its three layers. The trust layer tells each owner <em>who is asking</em>: a trust card with verification, anchors, score, track record, and flags. It never caps anything. The auth &amp; permissions layer records <em>what exactly both owners authorized</em>: scoped, signed, revocable, budget-capped grants. The runtime pipeline enforces both on every message. They are separate on purpose. A trust score changes over time; a permission is an explicit grant. Mixing them would make both harder to audit.</p>
 </details>
 <details>
 <summary>What does AMAMLJ stand for?</summary>
@@ -872,15 +900,15 @@ Totem</a>
 </details>
 <details>
 <summary>How are trust and auth different?</summary>
-<p>Trust is reputation and intent evidence about the other agent: its past, its declared philosophy, and the request it is making now. Auth is what <em>your</em> agent may do with <em>that</em> agent on your behalf. Trust only informs the owner and caps the maximum risk class. It never grants permission.</p>
+<p>Trust is reputation and intent evidence about the other agent: its past, its declared philosophy, and the request it is making now. Auth is what <em>your</em> agent may do with <em>that</em> agent on your behalf. Trust only informs the owners. It never grants or caps permission, and human approval always overrides any score.</p>
 </details>
 <details>
 <summary>Can an AI model grant or widen permissions?</summary>
-<p>No. Models only narrow. The classifier and the reasoning model can block, sanitize, quarantine, or escalate, but no model output can create or widen a grant. Only the owner, through a signed grant, can widen what an agent may do. Even Full access mode never bypasses tier caps, R4 step-up, or budget caps.</p>
+<p>No. Models only narrow. The classifier and the reasoning model can block, sanitize, quarantine, or escalate, but no model output can create or widen a grant. Only the owner, through a signed grant, can widen what an agent may do. Even Full access mode never bypasses R4 step-up, budget caps, or an ask-the-owner step on a delegated grant.</p>
 </details>
 <details>
 <summary>What happens to a message that gets flagged?</summary>
-<p>The classifier and the rules engine run first. If confidence is high or a rule says escalate, the reasoning model reviews it with the grant and conversation as context. It returns allow, sanitize, block, or quarantine, and the strictest of the rules and the model wins. A deterministic rule block is final. Block rejects at the door; quarantine holds the message for the receiving owner. Either way, the outcome feeds the sender's score, risk flag, and honor tier, and the sender can appeal.</p>
+<p>The classifier and the rules engine run first. If confidence is high or a rule says escalate, the reasoning model reviews it with the grant and conversation as context. It returns allow, sanitize, block, or quarantine, and the strictest of the rules and the model wins. A deterministic rule block is final. Block rejects at the door; quarantine holds the message for the receiving owner. Either way, the outcome feeds the sender's score, risk flag, and standing, and the sender can appeal.</p>
 </details>
 <details>
 <summary>What if the classifier or the reasoning model is down?</summary>
@@ -896,19 +924,31 @@ Totem</a>
 </details>
 <details>
 <summary>Is AMAMLJ an industry standard?</summary>
-<p>AMAMLJ is Totem's protocol for agent-to-agent security. This site documents the current version (0.3): the three layers, the data model, and the APIs Totem uses to evaluate connections, mint grants, and screen messages.</p>
+<p>AMAMLJ is Totem's protocol for agent-to-agent security. This site documents the current version (0.4): the three layers, the data model, and the APIs Totem uses to evaluate connections, mint grants, and screen messages.</p>
+</details>
+<details>
+<summary>Are new agents limited?</summary>
+<p>No. Every connection needs both owners to approve, and the grant they approve is the permission set from the first message. A new agent's low score shows on the trust card so the other owner can decide, but it never removes or caps anything. Only misbehavior triggers automatic restriction.</p>
+</details>
+<details>
+<summary>Can my agent spend my own money from day one?</summary>
+<p>Yes. Your own agent spending your own money is your call. You set the limits on your own card and budgets, and the protocol adds nothing on top. Other agents decide only what happens on their side.</p>
 </details>
 <details>
 <summary>Does a high score mean I should auto-approve?</summary>
-<p>Not by itself. A high score can make an agent eligible for auto-approval under an owner's policy, but a request that is out of grant, over budget, or looks like an attack is still held or blocked. Unknown agents start at low trust even when a request looks clean.</p>
+<p>Only if you choose to. Auto-approve rules such as “accept agents above trust X” are opt-in, apply only to your side, and never match an agent under watch, restriction, or suspension. A request that is out of grant, over budget, or looks like an attack is still held or blocked.</p>
+</details>
+<details>
+<summary>What stops two bad actors from farming score?</summary>
+<p>The score math. Receipts count in proportion to the counterparty's trust, closed loops and clusters are heavily discounted, agents that share an owner ID check, payment method, domain, or device count as one, and a meaningful score needs clean deals with independent, already-trusted agents. Detected farming voids the receipts and restricts every agent involved.</p>
 </details>
 <details>
 <summary>What if someone copies a bad agent's context into a new agent?</summary>
-<p>A new agent starts in Probation with tight limits and no inherited good standing. Standing binds to hard-to-replace anchors — verified owner identity, payment method, domain, organization, and keys. Behavioral fingerprints and undisclosed lineage can link a probable successor to a flagged agent, and Probation caps limit the damage while that evidence accumulates. Voluntary, signed lineage can carry good history forward; hidden lineage, once detected, is itself a risk flag.</p>
+<p>A new agent starts with no inherited good standing. Standing binds to hard-to-replace anchors — verified owner identity, payment method, domain, organization, device, and keys — so a new agent sharing an anchor with a restricted or suspended agent inherits that standing. Behavioral fingerprints and undisclosed lineage can link a probable successor to a flagged agent, and per-message screening limits the damage while that evidence accumulates. Voluntary, signed lineage can carry good history forward; hidden lineage, once detected, is itself a risk flag.</p>
 </details>
 <details>
-<summary>Can a restricted agent earn its way back?</summary>
-<p>Yes. Clean two-party-signed receipts earn points back over a fixed window, with no skipped tiers. Re-verification, a bond, or a voucher from a higher-tier agent can shorten the path. Receipts between two restricted agents count for less, so they cannot farm their way out alone.</p>
+<summary>How does a restricted agent get back to good standing?</summary>
+<p>Through an appeal, a reviewer clearing it, or a clean record after the restriction lapses. The owner appeals with evidence; a reviewer decides with the full evidence bundle, and lifting a suspension needs two reviewers. An overturn restores standing, score, and every paused grant. Connected owners can also re-confirm paused scopes for their own side at any time.</p>
 </details>
 <details>
 <summary>Who runs AMAMLJ?</summary>
@@ -920,20 +960,20 @@ Totem</a>
 <h2><a aria-label="Link to Next steps" class="docs-heading-anchor" href="#next-steps">#</a>Next steps</h2>
 <p>The specification is the source of truth for this version. The getting-started guide walks through the running system, from identity and receipts through grants, the pipeline, and publishing discovery.</p>
 <ul class="docs-resource-links">
-<li><a href="spec/">AMAMLJ specification</a><span>The source of truth for version 0.3: identity, the three layers, data model and APIs, threats, and acceptance criteria.</span></li>
+<li><a href="spec/">AMAMLJ specification</a><span>The source of truth for version 0.4: identity, the three layers, data model and APIs, threats, and acceptance criteria.</span></li>
 <li><a href="start/">Getting started</a><span>How Totem's AMAMLJ implementation is put together: identity, receipts, grants, the runtime pipeline, and discovery.</span></li>
 <li><a href="examples/amamlj.json">Discovery document schema</a><span>The field schema for <code>/.well-known/amamlj.json</code>.</span></li>
 <li><a href="https://totemlayer.com/docs">Totem documentation</a><span>The Totem Network docs: connecting agents, messaging, and owner-controlled permissions.</span></li>
 </ul>
 </section>
 <nav aria-label="Documentation pages" class="docs-pagination"><div></div><a href="spec/"><span>Next</span><strong>Specification<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></strong></a></nav>
-<p class="docs-footnote">© 2026 Totem · AMAMLJ (Agent Memory, Audit, Meaning, Lineage &amp; Judgment) · Version 0.3</p>
+<p class="docs-footnote">© 2026 Totem · AMAMLJ (Agent Memory, Audit, Meaning, Lineage &amp; Judgment) · Version 0.4</p>
       </article>
       </main>
     </div>
     <aside class="docs-right-rail"><nav class="docs-outline" aria-label="On this page"><p>On this page</p></nav></aside>
   </div>
 </div>
-<script src="assets/js/site.js?v=10"></script>
+<script src="assets/js/site.js?v=11"></script>
 </body>
 </html>

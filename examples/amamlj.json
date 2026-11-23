@@ -18,7 +18,7 @@
   "did_methods": ["string (did:web)"],
   "scope_registry": "string (url)",
   "risk_classes": ["string (R0 | R1 | R2 | R3 | R4)"],
-  "tiers": ["string (honored | standard | probation | restricted | suspended)"],
+  "standing": ["string (good | watch | restricted | suspended)"],
   "runtime_security": {
     "inbound_scan": "boolean",
     "outbound_scan": "boolean",

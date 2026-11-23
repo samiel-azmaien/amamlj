@@ -4,8 +4,8 @@ Static site for **AMAMLJ** (Agent Memory, Audit, Meaning, Lineage & Judgment), T
 
 ## Pages
 
-- `index.html`: overview (three layers, lifecycle diagram, permissions and risk classes, runtime pipeline, tiers)
-- `spec/`: version 0.3 specification
+- `index.html`: overview (three layers, lifecycle diagram, permissions and risk classes, runtime pipeline, standing and automatic restriction)
+- `spec/`: version 0.4 specification
 - `start/`: getting started — how the running system is put together
 - `examples/`: field schemas for `amamlj.json`, receipt, policy, grant, and trust-decision documents (types only, no instance values)
 

@@ -35,6 +35,15 @@ GLOBAL_ALIASES = [
     "R2",
     "R3",
     "R4",
+    "standing",
+    "restriction",
+    "suspension",
+    "appeal",
+    "trust card",
+    "new agent",
+    "farming",
+    "sybil",
+    "auto-approve",
 ]
 
 SKIP_TAGS = {"script", "style", "svg", "nav", "header"}

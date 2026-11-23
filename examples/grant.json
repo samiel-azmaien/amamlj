@@ -14,7 +14,7 @@
         "max_msgs_per_day": "integer (optional)",
         "max_msg_bytes": "integer (optional)",
         "max_rows_per_request": "integer (optional)",
-        "approval": "string (auto | ask_each)",
+        "approval": "string (auto | ask_each | deny; a delegated child is never less strict than its parent)",
         "budget": {
           "currency": "string (ISO 4217)",
           "max_per_action": "number",
@@ -31,7 +31,7 @@
   "per_scope_approval": "object (scope → auto | ask_each)",
   "trust_snapshot": {
     "decision_id": "string",
-    "tier": "string (honored | standard | probation | restricted | suspended)",
+    "standing": "string (good | watch | restricted | suspended)",
     "score": "integer",
     "confidence": "number (0–1)"
   },

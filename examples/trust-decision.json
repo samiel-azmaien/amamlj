@@ -6,12 +6,18 @@
   "expires_at": "string (ISO 8601)",
   "subject": "string (did:web)",
   "for": "string (did:web)",
-  "tier": "string (honored | standard | probation | restricted | suspended)",
+  "standing": "string (good | watch | restricted | suspended)",
+  "new_agent": "boolean",
   "score": "integer",
   "confidence": "number (0–1)",
   "verification": {
-    "tier": "string (V0 | V1 | ...)",
+    "level": "string (V0 | V1 | V2 | V3)",
     "claims": ["string"]
+  },
+  "anchors": {
+    "domain": "string | null",
+    "organization": "string | null",
+    "owner_kyc": "boolean"
   },
   "risk_flag": "string (none | watch | warning | suspended)",
   "past": {
@@ -35,8 +41,7 @@
     "probable_successor_of": "string (did:web) | null",
     "links_possible": "integer"
   },
-  "outcome": "string (allow | allow_to_owner | deny)",
-  "max_grantable_risk_class": "string (R0 | R1 | R2 | R3 | R4)",
+  "outcome": "string (show_to_owners | auto_accept_per_owner_rule | deny_suspended)",
   "suggested_grant": {
     "scopes": ["string"],
     "budget": {
